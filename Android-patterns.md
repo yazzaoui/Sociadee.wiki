@@ -1,0 +1,1 @@
+http://unitid.nl/androidpatterns/
