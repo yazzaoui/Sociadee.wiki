@@ -1,1 +1,3 @@
-Welcome to the Sociadee wiki!
+Plop sur le wiki :)
+
+[Couleurs](http://www.colourlovers.com/palette/444487/Curiosity_Killed)
